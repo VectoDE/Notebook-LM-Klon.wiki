@@ -22,9 +22,9 @@ Dieser Leitfaden ist exakt auf eine **10-minütige Loom-Präsentation** zugeschn
 ## Schaubild 1 für Minute 5:15 – Gesamtsystem auf einen Blick
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-overview-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-overview-light.svg">
-  <img alt="Single-Worker Edge-Architektur" src="./assets/architecture-overview-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/architecture-overview-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/architecture-overview-light.svg">
+  <img alt="Single-Worker Edge-Architektur" src="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/architecture-overview-light.svg" width="100%">
 </picture>
 
 **Sprechpunkte dazu:**
@@ -36,9 +36,9 @@ Dieser Leitfaden ist exakt auf eine **10-minütige Loom-Präsentation** zugeschn
 ## Schaubild 2 für Minute 6:15 – Warum unsere Hybrid-Vektorsuche so schnell ist
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/rag-pipeline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/rag-pipeline-light.svg">
-  <img alt="Hybrid-RAG-Pipeline" src="./assets/rag-pipeline-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/rag-pipeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/rag-pipeline-light.svg">
+  <img alt="Hybrid-RAG-Pipeline" src="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/rag-pipeline-light.svg" width="100%">
 </picture>
 
 **Sprechpunkte dazu:**
@@ -50,9 +50,9 @@ Dieser Leitfaden ist exakt auf eine **10-minütige Loom-Präsentation** zugeschn
 ## Schaubild 3 für Minute 7:30 – Das Andock-Konzept an Everlasts RelationFlow
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/relationflow-bridge-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/relationflow-bridge-light.svg">
-  <img alt="RelationFlow Bridge-Architektur" src="./assets/relationflow-bridge-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/relationflow-bridge-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/relationflow-bridge-light.svg">
+  <img alt="RelationFlow Bridge-Architektur" src="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/relationflow-bridge-light.svg" width="100%">
 </picture>
 
 **Sprechpunkte dazu:**
@@ -64,9 +64,9 @@ Dieser Leitfaden ist exakt auf eine **10-minütige Loom-Präsentation** zugeschn
 ## Schaubild 4 für Minute 8:15 – Security, DSGVO, EU AI Act & WCAG 2.2 AAA
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/security-layers-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/security-layers-light.svg">
-  <img alt="Defense-in-Depth Sicherheits- & Compliance-Schichten" src="./assets/security-layers-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/security-layers-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/security-layers-light.svg">
+  <img alt="Defense-in-Depth Sicherheits- & Compliance-Schichten" src="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/security-layers-light.svg" width="100%">
 </picture>
 
 **Sprechpunkte dazu:**

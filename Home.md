@@ -1,9 +1,9 @@
 # RelationNotes – NotebookLM & RelationFlow Knowledge Studio
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.svg">
-  <img alt="RelationNotes Hero Banner" src="./assets/hero-banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/hero-banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/hero-banner-light.svg">
+  <img alt="RelationNotes Hero Banner" src="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/hero-banner-light.svg" width="100%">
 </picture>
 
 Willkommen im offiziellen technischen Projekthandbuch und Architektur-Wiki von **RelationNotes – NotebookLM & RelationFlow Knowledge Studio**.

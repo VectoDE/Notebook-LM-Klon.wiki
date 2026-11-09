@@ -3,9 +3,9 @@
 Stand: 2026-11-09 · Verifiziert durch automatisierte Tests (`fts5-probe.test.ts`, `crypto-benchmark.test.ts`)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-overview-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-overview-light.svg">
-  <img alt="Single-Worker Edge-Architektur" src="./assets/architecture-overview-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/architecture-overview-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/architecture-overview-light.svg">
+  <img alt="Single-Worker Edge-Architektur" src="https://raw.githubusercontent.com/VectoDE/Notebook-LM-Klon/main/docs/assets/architecture-overview-light.svg" width="100%">
 </picture>
 
 ## 1. Übersicht der harten Plattform-Grenzen (Cloudflare Free vs. Paid)
